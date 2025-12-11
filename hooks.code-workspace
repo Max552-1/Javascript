@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": ".git/hooks"
+		},
+		{
+			"path": ".git/objects"
+		},
+		{
+			"path": ".git/info"
+		},
+		{
+			"path": ".git/refs"
+		}
+	],
+	"settings": {}
+}
